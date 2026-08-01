@@ -1,0 +1,235 @@
+@font-face {
+  font-family: 'Roboto'; 
+  src: url('Roboto-Medium.ttf') format('truetype'); 
+  font-style: normal;
+}
+@font-face{
+  font-family: 'RobotoItalic'; 
+  src: url('3961.ttf') format('truetype'); 
+  font-style: normal;
+}
+:root {
+  /* В коде цвета было 7 знаков вместо 6. Исправлено на валидный hex */
+  --color-green: #007765; 
+  
+  /* Переменная должна ссылаться на НАЗВАНИЕ шрифта из @font-face, а не на имя файла */
+  --font: 'Roboto', sans-serif;
+  --fontItalic: 'RobotoItalic;'
+}
+
+html,body{
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  width: 100%;
+}
+
+.fone{
+  background: var(--color-green);
+  height: 84px;
+  width: 100%;
+}
+
+.logo{
+  position: absolute !important;
+  right: 1325px !important;  
+  top: 20px !important;
+}
+
+.buttons_logo{
+  position: absolute !important;
+  right: 25px !important;
+  top: 25px !important;
+}
+.link1, .link2, .link3{
+  color: #ffffff;
+  text-decoration: none;
+  font-family: var(--font);
+}
+
+.fotka {
+  position: relative
+}
+
+.problemfoto{
+  height: 400px;
+  width: 100%;
+  display: block;
+}
+
+.text{
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-family: var(--font);
+  font-size: 72px;
+  color: aliceblue;
+}
+
+.block2{
+ max-width: 800px;         /* Ограничиваем максимальную ширину текста для удобства чтения */
+  margin: 0 auto;           /* Магия CSS: автоматически центрирует сам контейнер на странице */
+  padding: 10px 20px;       /* Отступы сверху/снизу и по бокам */
+  font-family: var(--font); /* Применяем ваш шрифт */
+}
+.beneath{
+  font-size: 24px;
+}
+
+.theproblem{
+  text-align: center;       /* Выравнивает текст заголовка строго по центру */
+  color: #007765;           /* Ваш зеленый цвет */
+  font-size: 64px;
+  margin-bottom: 30px;
+  white-space: nowrap;
+}
+
+.text2{
+  font-family: var(--font);
+}
+
+.fotka2 {
+  position: relative;
+}
+.setka{
+  height: 450px;
+  width: 100%;
+  display: block;
+}
+
+.textfotka2{
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%,-50%);
+  font-family: var(--font);
+  color: #fff;
+  font-size: 32px;
+}
+
+.ppc_logo{
+ max-width: 799px;         /* Ограничиваем максимальную ширину текста для удобства чтения */
+  margin: 0 auto;           /* Магия CSS: автоматически центрирует сам контейнер на странице */
+  padding: 10px 20px;       /* Отступы сверху/снизу и по бокам */
+  font-family: var(--font); /* Применяем ваш шрифт */
+}
+
+.ppcc_logo{
+  color: #007765;
+  font-size: 32px;
+  margin-bottom: 30px;
+  float: left;
+  padding: 0px   30px  0px  5px;
+}
+
+.p_logo{
+  font-family: var(--font);
+  font-size: 24px;
+}
+.int{
+  padding: 5px  20px 5px 20px;
+  font-size: 64px;
+  color: #007765;
+  white-space: nowrap;
+}
+.text3 p{
+  margin-top: -15px;
+  font-size: 20px;
+}
+.shift{
+  font-family: var(--fontItalic);
+}
+
+.team{
+  position: relative;
+}
+.fon2{
+  width: 100%;
+  height: 845px;
+  display: block;
+}
+body {
+  font-family: 'Roboto', sans-serif;
+  background: #eee;
+}
+
+h1 {
+  color: #007765;
+  font-weight: 500;
+  text-align: 65%;
+  padding: 5px 250px;
+  font-size: 62px;
+}
+
+.container {
+  width: 1200px;
+  margin: 0 auto;
+}
+
+.members {
+  display: flex;
+  flex-wrap: wrap;
+  width: 65%;
+}
+
+.member {
+  text-align: center;
+  flex-basis: 33%;
+  padding: 24px;
+  box-sizing: border-box;
+  margin-bottom: 30px;
+}
+
+.member-name {
+  margin: 0;
+  margin-top: 12px;
+  font-weight: 600;
+  font-size: 24px;
+  color: #007765;
+}
+
+.member-role {
+  font-style: italic;
+  font-size: 18px;
+}
+.creart{
+  position: relative;
+}
+.foter{
+  width: 100%;
+  display: block;
+  color: #333333;
+}
+.text4{
+  position: absolute;
+  font-family: var(--fontItalic);
+  color: #ffffff;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  padding: 0px 0px 40px 0px;
+  font-size: 32px;
+}
+.mydog{
+  position: absolute;
+  height: 100%;
+  width: 150px;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  padding: 20px 1350px 20px 0px;
+}
+/* Для старых мониторов */
+.main-content {
+  width: 70%;
+  float: left;
+}
+.sidebar {
+  width: 30%;
+  float: right;
+}
+
+
+
+
